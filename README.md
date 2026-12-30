@@ -1,59 +1,73 @@
-# AI Usage & Impact on Students and Professionals
+# AI Usage & Impact on Students and Professionals | Excel
 
 ## Project Overview
 
-This project explores how students and professionals use Artificial Intelligence (AI) in their daily lives and how it affects their productivity, accuracy, time management, and overall satisfaction.
+This project explores how students and professionals use Artificial Intelligence (AI) in their daily lives and how it influences productivity, accuracy, time management, and overall satisfaction.
 
-Using Microsoft Excel, I am working with an AI usage dataset to clean, organize, and analyze the data. I am also creating additional calculated columns using Excel formulas to understand user behavior, identify usage patterns, and classify users based on different conditions.
+Using **Microsoft Excel**, the project involves cleaning, organizing, and analysing an AI usage dataset containing 300 records and 30 columns. Excel formulas and logical functions are used to create calculated columns, classify users, identify usage patterns, and explore relationships within the data.
 
-The project focuses on developing practical Excel skills through hands-on data cleaning, logical functions, and data classification.
+The project also includes Pivot Tables, charts, and an interactive dashboard to present key findings and make the analysis easier to understand.
 
-## Dataset Description
+## Dataset Overview
 
-The dataset contains information about AI users, including:
+The dataset contains **300 records and 30 columns**, covering different aspects of AI adoption and usage.
 
-- **User Information:** User ID, Age, Gender, Country, User Type
-- **Education & Profession:** Education Level, Profession
-- **AI Usage:** AI Tool, AI Purpose, AI Usage Hours Per Day, Tasks Performed
-- **Financial Information:** Monthly Income, Monthly AI Cost
-- **Performance Metrics:** Productivity Score, Accuracy Rating, Satisfaction Score, Time Saved Hours Per Week
-- **User Feedback:** Would Recommend, Work or Study Hours Per Day
+Key information includes:
+
+- **User Information:** User ID, Age, Gender, Country, User Type.
+- **Education & Profession:** Education Level, Profession.
+- **AI Usage:** AI Tool, AI Purpose, AI Usage Hours Per Day, Tasks Performed.
+- **Financial Information:** Monthly Income, Monthly AI Cost.
+- **Performance Metrics:** Productivity Score, Accuracy Rating, Satisfaction Score, Time Saved Hours Per Week.
+- **User Feedback:** Would Recommend, Work or Study Hours Per Day.
+
+## Tools & Technologies
+
+- Microsoft Excel
+- Excel Formulas & Functions
+- Pivot Tables
+- Excel Charts & Dashboards
+- GitHub for project documentation and version control
+
+## Data Preparation & Cleaning
+
+The dataset was prepared and organized before performing analysis.
+
+Key preparation activities included:
+
+- Reviewing and organizing raw dataset records.
+- Identifying and handling data inconsistencies.
+- Applying filters to explore specific user groups.
+- Converting text-based numeric values into numerical formats.
+- Creating additional calculated columns using Excel formulas.
 
 ## Excel Skills & Techniques
 
 ### Excel Functions Used
 
-- IF
-- IFS
-- AND
-- OR
-- IF with AND
-- IF with OR
-- NUMBERVALUE
+- `IF()`
+- `IFS()`
+- `AND()`
+- `OR()`
+- `IF()` with `AND()`
+- `IF()` with `OR()`
+- `NUMBERVALUE()`
+- `VLOOKUP()`
+- `XLOOKUP()`
 
 ### Excel Features & Tools
 
-- Data Cleaning
-- Applying Filters
-- Creating Calculated Columns
-- Using Logical Conditions for Data Classification
-- Converting text values into numbers
-
-## Daily Practice & Problem Solving
-
-Along with cleaning and organizing the dataset, I am solving new questions and creating practical problems based on the available dataset every day.
-
-These questions help me:
-
-- Improve my understanding of the dataset.
-- Practise Excel formulas and logical functions.
-- Apply different conditions to real-world data scenarios.
-- Develop problem-solving and analytical thinking skills.
-- Explore patterns and relationships within the data.
-
-I am continuously adding new questions, solutions, and formulas to strengthen my Excel skills and improve my ability to work with data.
+- Data Cleaning and Preparation
+- Calculated Columns
+- Logical Conditions and User Classification
+- Pivot Tables (8+)
+- Dashboard Creation
+- Data Visualization (8+ Charts)
+- KPI Cards
 
 ## Calculated Columns Created
+
+Additional columns were created using Excel formulas to classify users and apply business rules.
 
 - Accuracy Status
 - Accuracy Status for All
@@ -68,35 +82,44 @@ I am continuously adding new questions, solutions, and formulas to strengthen my
 ### 1. Billing Criteria Fixed
 
 **Formula:**
+
 ```excel
 =NUMBERVALUE(IF(OR(O2>5,H2>5000),"20","5"))
 ```
 
 **Logic:**
 
-- Uses the OR function to check two conditions.
-- If the value in O2 is greater than 5 OR the value in H2 is greater than 5000, the billing criteria is set to 20.
+- Uses `OR()` to evaluate two conditions.
+- If O2 is greater than 5 OR H2 is greater than 5000, the billing criteria is set to 20.
 - If neither condition is met, the billing criteria is set to 5.
-- NUMBERVALUE converts the returned text value into a numeric value.
+- `NUMBERVALUE()` converts the returned text into a numeric value.
 
-This creates a fixed billing classification based on the specified conditions.
+This formula demonstrates the use of nested logical functions to apply conditional classification.
 
 ## Project Objectives
 
 - Explore AI adoption among students and professionals.
-- Understand AI usage patterns and user behavior.
+- Understand AI usage patterns and user behaviour.
 - Examine productivity, accuracy, and satisfaction levels.
-- Practice Excel logical functions and conditional formulas.
-- Classify users based on multiple conditions.
-- Develop practical data handling and analytical skills.
+- Identify patterns across different user groups.
+- Apply Excel formulas to create calculated columns and classifications.
+- Summarize data using Pivot Tables and visualizations.
+- Present findings through an Excel dashboard.
 
-## Tools Used
+## Key Learning Outcomes
 
-- Microsoft Excel
-- GitHub for project documentation and version control
+Through this project, I gained practical experience in:
+
+- Cleaning and organizing datasets in Excel.
+- Applying logical and lookup functions.
+- Creating calculated columns using multiple conditions.
+- Summarizing data using Pivot Tables.
+- Building charts and KPI cards.
+- Developing an interactive dashboard.
+- Improving analytical thinking through practical data questions.
 
 ## Project Status
 
 **Ongoing**
 
-This project is being updated as I learn and apply new Excel functions and techniques. New calculated columns, formulas, analysis, questions, solutions, and insights will be added as the project progresses.
+This project is continuously updated as I explore new Excel techniques, solve analytical questions, and develop further insights from the dataset.
