@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project explores how students and professionals use Artificial Intelligence (AI) in their daily lives and how it influences productivity, accuracy, time management, and overall satisfaction.
+This project explores how students and professionals use Artificial Intelligence (AI) in their daily lives and examines its impact on productivity, accuracy, time management, and overall satisfaction.
 
-Using **Microsoft Excel**, the project involves cleaning, organizing, and analysing an AI usage dataset containing 300 records and 30 columns. Excel formulas and logical functions are used to create calculated columns, classify users, identify usage patterns, and explore relationships within the data.
+Using **Microsoft Excel**, I worked with a dataset containing **300 records and 30 columns** to clean, organize, and analyse AI usage patterns. I applied Excel formulas, logical functions, and lookup functions to create calculated columns, classify users, and explore relationships across different variables.
 
-The project also includes Pivot Tables, charts, and an interactive dashboard to present key findings and make the analysis easier to understand.
+The project also includes **8+ Pivot Tables, 8+ charts, KPI cards, and an interactive Excel dashboard** to summarize data and communicate key insights through visualizations.
 
 ## Dataset Overview
 
@@ -27,13 +27,13 @@ Key information includes:
 - Excel Formulas & Functions
 - Pivot Tables
 - Excel Charts & Dashboards
-- GitHub for project documentation and version control
+- GitHub for Documentation and Version Control
 
 ## Data Preparation & Cleaning
 
-The dataset was prepared and organized before performing analysis.
+Before performing the analysis, the dataset was reviewed and prepared to improve consistency and usability.
 
-Key preparation activities included:
+Key activities included:
 
 - Reviewing and organizing raw dataset records.
 - Identifying and handling data inconsistencies.
@@ -49,8 +49,8 @@ Key preparation activities included:
 - `IFS()`
 - `AND()`
 - `OR()`
-- `IF()` with `AND()`
-- `IF()` with `OR()`
+- Nested `IF()` with `AND()`
+- Nested `IF()` with `OR()`
 - `NUMBERVALUE()`
 - `VLOOKUP()`
 - `XLOOKUP()`
@@ -64,10 +64,11 @@ Key preparation activities included:
 - Dashboard Creation
 - Data Visualization (8+ Charts)
 - KPI Cards
+- Interactive Dashboard Elements
 
 ## Calculated Columns Created
 
-Additional columns were created using Excel formulas to classify users and apply business rules.
+Additional columns were created using Excel formulas to apply logical conditions and classify users based on defined criteria.
 
 - Accuracy Status
 - Accuracy Status for All
@@ -94,7 +95,7 @@ Additional columns were created using Excel formulas to classify users and apply
 - If neither condition is met, the billing criteria is set to 5.
 - `NUMBERVALUE()` converts the returned text into a numeric value.
 
-This formula demonstrates the use of nested logical functions to apply conditional classification.
+This demonstrates how nested logical functions can be used to apply conditional business rules and create calculated fields.
 
 ## Project Objectives
 
@@ -104,7 +105,7 @@ This formula demonstrates the use of nested logical functions to apply condition
 - Identify patterns across different user groups.
 - Apply Excel formulas to create calculated columns and classifications.
 - Summarize data using Pivot Tables and visualizations.
-- Present findings through an Excel dashboard.
+- Present findings through an interactive Excel dashboard.
 
 ## Key Learning Outcomes
 
@@ -116,10 +117,11 @@ Through this project, I gained practical experience in:
 - Summarizing data using Pivot Tables.
 - Building charts and KPI cards.
 - Developing an interactive dashboard.
+- Exploring data relationships and identifying patterns.
 - Improving analytical thinking through practical data questions.
 
 ## Project Status
 
 **Ongoing**
 
-This project is continuously updated as I explore new Excel techniques, solve analytical questions, and develop further insights from the dataset.
+This project is being updated as I explore additional Excel techniques, work on analytical questions, and develop further insights from the dataset.
